@@ -78,14 +78,18 @@
 
 <br/>
 
-<!-- LIVE GITHUB ACTIONS SLOTS (uncomment after first .github/workflows/velocity-readme.yml run creates output branch)
+<!-- LIVE GITHUB ACTIONS SLOTS (auto-updated every 12h by .github/workflows/velocity-readme.yml) -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/illUMiNAl004/illUMiNAl004/output/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Isometric Contribution Skyline" />
 </div>
+
+<br/>
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/illUMiNAl004/illUMiNAl004/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
 </div>
--->
+
+<br/>
 
 ### Also Built
 
