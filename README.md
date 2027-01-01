@@ -1,4 +1,4 @@
-<!-- Direction A: Velocity Twin + 3D Wireframe Camera -->
+<!-- Direction A v3: Velocity Twin + 3D Wireframe Camera + Fluid Visual Highlights -->
 <div align="center">
   <a href="https://iamtanishqsaria.vercel.app">
     <img src="./assets/hero-velocity.svg" width="100%" alt="Tanishq Saria · Velocity Portfolio Hero" />
@@ -16,7 +16,7 @@
 <!-- FLAGSHIP BENTO: 2-UP ROW 1 -->
 <p align="center">
   <a href="https://duehalo.netlify.app"><img src="./assets/tile-duehalo.svg" width="49.2%" alt="DueHalo · Spotlight, but for your deadlines." /></a>
-  <a href="https://foundthelost.com"><img src="./assets/tile-foundthelost.svg" width="49.2%" alt="FoundTheLost · Make lost temporary." /></a>
+  <a href="https://foundthelost.com"><img src="./assets/tile-foundthelost.svg" width="49.2%" alt="FoundTheLost · Cofounder and built · Make lost temporary." /></a>
 </p>
 
 <!-- FLAGSHIP BENTO: 2-UP ROW 2 -->
@@ -40,77 +40,41 @@
 
 <br/>
 
-<!-- Interactive terminal drawers (native GitHub <details>) -->
-<details>
-<summary><code>❯ cat ~/now.json</code></summary>
-
-```json
-{
-  "building": [
-    "DueHalo v0.4.4 · private beta macOS deadline bar",
-    "FoundTheLost · cofounded, open beta, Spring 2027 UMass pilot",
-    "Doal · lid-closed awake mode for Mac",
-    "SpeedKey · password manager for AI agents"
-  ],
-  "researching": "Quantum repeater chains in Julia at ACQuIRe Quantum Lab",
-  "teaching": "Undergraduate TA, Manning CICS (AI, previously Intro to C)",
-  "watching": "Every WWDC and Google I/O keynote on day one",
-  "looking_for": "New grad SWE / Product / AI roles starting May 2027 (US & Dubai)"
-}
-```
-
-</details>
+<!-- WORK: Top 4 most recent & active roles + minimal dropdown for earlier 5 -->
+<div align="center">
+  <img src="./assets/work-top4.svg" width="100%" alt="Recent and Active Work Experience (Top 4)" />
+</div>
 
 <details>
-<summary><code>❯ ls ~/work/ &amp;&amp; cat ~/honors.txt</code></summary>
-
-- **1st Prize · Adobe Create Now** (San Jose, Jul 2026) · team took first out of around 10 teams at Adobe HQ
-- **1st Place &amp; $3,000 · Berthiaume Tech Challenge** (UMass, Nov 2026) · pitched **FoundTheLost** out of 50+ teams
-- **Chancellor's Award Scholar** · UMass Amherst
-- **Arc Student Ambassador** · The Browser Company (1 of 50 worldwide, 2,500+ UMass users)
-- **IBM Z Student Ambassador** · leadership &amp; mainframe computing program
-- **Consumer Insights Extern** · Beats by Dre (Summer 2024, Python sentiment analysis on customer reviews)
-- **Software Engineering Fellow** · Headstarter (Summer 2024)
-
-</details>
-
-<details>
-<summary><code>❯ cat ~/stack.yml</code></summary>
-
-```yaml
-product_and_ui:
-  - TypeScript, React, Next.js, Tailwind CSS, HTML/CSS
-backend_and_data:
-  - Python, SQL, Node.js, REST APIs, PostgreSQL
-ai_and_evals:
-  - Evaluation harnesses, multi-provider fallbacks, prompt & dataset labeling
-native_and_systems:
-  - Swift (macOS), Julia, C, Git, Linux
-```
-
-</details>
-
-<details>
-<summary><code>❯ open ~/links</code></summary>
-
-| Destination | Link |
-| :--- | :--- |
-| **Portfolio** | [iamtanishqsaria.vercel.app](https://iamtanishqsaria.vercel.app) |
-| **LinkedIn** | [linkedin.com/in/tanishq-s](https://www.linkedin.com/in/tanishq-s) |
-| **GitHub** | [github.com/illUMiNAl004](https://github.com/illUMiNAl004) |
-| **DueHalo** | [duehalo.netlify.app](https://duehalo.netlify.app) · [releases](https://github.com/illUMiNAl004/duehalo-releases) |
-| **FoundTheLost** | [foundthelost.com](https://foundthelost.com) |
-| **Doppel** | [finditsdoppel.vercel.app](https://finditsdoppel.vercel.app) |
-| **Yapload** | [yap-offload.vercel.app](https://yap-offload.vercel.app) · [source](https://github.com/illUMiNAl004/Yap-Offload) |
-| **Automons** | [github.com/illUMiNAl004/automons](https://github.com/illUMiNAl004/automons) |
-
+<summary><sub>See 5 more roles (SolarWinds, Dubai Islamic Bank, Beyobo, CICS Tech Conference, Arc) ↓</sub></summary>
+<br/>
+<div align="center">
+  <img src="./assets/work-more.svg" width="100%" alt="Earlier Internships, Campus Leadership, and Ambassador Roles" />
+</div>
 </details>
 
 <br/>
 
+<!-- FLUID VISUAL HIGHLIGHTS: Replaces boxy CLI drawers with open editorial UI -->
 <div align="center">
-  <img src="./assets/work-spine.svg" width="100%" alt="Work and Campus Experience Spine" />
+  <img src="./assets/highlights-fluid.svg" width="100%" alt="Now Focus, Honors, Milestones, and Capability Stack" />
 </div>
+
+<p align="center">
+  <a href="https://iamtanishqsaria.vercel.app"><strong>iamtanishqsaria.vercel.app</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/tanishq-s">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://foundthelost.com">FoundTheLost</a>
+  &nbsp;·&nbsp;
+  <a href="https://duehalo.netlify.app">DueHalo</a>
+  &nbsp;·&nbsp;
+  <a href="https://finditsdoppel.vercel.app">Doppel</a>
+  &nbsp;·&nbsp;
+  <a href="https://yap-offload.vercel.app">Yapload</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/illUMiNAl004/automons">Automons</a>
+</p>
 
 <br/>
 
@@ -125,13 +89,60 @@ native_and_systems:
 
 ### Also Built
 
-| Year | Project | Notes |
-| :--- | :--- | :--- |
-| 2026 | **Future of Computing** | Website for the UMass CICS Tech Conference (~80 attendees) |
-| 2026 | **MenuLens** | Hackathon team of 3 · photo of a menu to dish previews |
-| 2026 | **UserZero** | Hackathon build · automated UX walkthrough reports |
-| 2025 | **[StudyBuddy](https://github.com/illUMiNAl004/StudyBuddy)** | *Team project* · find study groups at UMass |
-| 2025 | **[RideLink](https://github.com/illUMiNAl004/CS520ProjectTeam4)** | *Team project* · campus rideshare map, booking &amp; matching |
-| 2025 | **SwipeUMass** | Card-swipe discovery for campus events |
-| 2024 | **uSwap** | Weekend build (team of 2) · campus buy, sell &amp; swap |
-| 2024 | **StudyFlash** / **Inventoracker** | Notes to flashcards &amp; home inventory tracker |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://cicstechconference.netlify.app"><img src="./assets/thumbs/future-of-computing.jpg" width="100%" alt="Future of Computing · Tech Conference Website" /></a><br/>
+      <strong><a href="https://cicstechconference.netlify.app">Future of Computing ↗</a></strong> · <sub>2026</sub><br/>
+      <sub>Website for the UMass CICS Tech Conference (80+ attendees)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/thumbs/userzero.jpg" width="100%" alt="UserZero · Automated UX Walkthrough Reports" /><br/>
+      <strong>UserZero</strong> · <sub>2026</sub><br/>
+      <sub>Hackathon build · automated UX walkthrough reports</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/thumbs/menulens.svg" width="100%" alt="MenuLens · Photo of a Menu to Dish Previews" /><br/>
+      <strong>MenuLens</strong> · <sub>2026</sub><br/>
+      <sub>Hackathon (team of 3) · menu photo to dish previews</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/illUMiNAl004/CS520ProjectTeam4"><img src="./assets/thumbs/ridelink.svg" width="100%" alt="RideLink · Campus Rideshare Map and Matching" /></a><br/>
+      <strong><a href="https://github.com/illUMiNAl004/CS520ProjectTeam4">RideLink ↗</a></strong> · <sub>2026</sub><br/>
+      <sub><em>Team project</em> · campus rideshare map, booking &amp; matching</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><sub>See 4 more builds (StudyBuddy, SwipeUMass, uSwap, Inventoracker &amp; StudyFlash) ↓</sub></summary>
+<br/>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/illUMiNAl004/StudyBuddy"><img src="./assets/thumbs/studybuddy.svg" width="100%" alt="StudyBuddy · Study Groups at UMass" /></a><br/>
+      <strong><a href="https://github.com/illUMiNAl004/StudyBuddy">StudyBuddy ↗</a></strong> · <sub>2026</sub><br/>
+      <sub><em>Team project</em> · find study groups &amp; share notes at UMass</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/thumbs/swipeumass.svg" width="100%" alt="SwipeUMass · Card-Swipe Event Discovery" /><br/>
+      <strong>SwipeUMass</strong> · <sub>2025</sub><br/>
+      <sub>Card-swipe discovery for campus events</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/illUMiNAl004/uswap"><img src="./assets/thumbs/uswap.svg" width="100%" alt="uSwap · Campus Buy, Sell, and Swap" /></a><br/>
+      <strong><a href="https://github.com/illUMiNAl004/uswap">uSwap ↗</a></strong> · <sub>2024</sub><br/>
+      <sub>Weekend build (team of 2) · campus buy, sell &amp; swap</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://inventoracker.vercel.app"><img src="./assets/thumbs/inventoracker.jpg" width="100%" alt="Inventoracker · Home Inventory Tracker" /></a><br/>
+      <strong><a href="https://inventoracker.vercel.app">Inventoracker ↗</a></strong> · <sub>2024</sub><br/>
+      <sub>Home inventory tracker (plus StudyFlash: notes to flashcards)</sub>
+    </td>
+  </tr>
+</table>
+</details>
