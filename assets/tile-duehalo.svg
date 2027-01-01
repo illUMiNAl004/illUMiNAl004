@@ -93,10 +93,10 @@
       <rect class="dh-prog" x="14" y="34" width="224" height="3.2" rx="1.6" fill="url(#dhBar)"/>
     </g>
 
-    <!-- Bottom divider + QA-clean factual metrics (zero user/waitlist/download counts) -->
+    <!-- Bottom divider + verified metrics -->
     <line x1="24" y1="208" x2="436" y2="208" stroke="#1f2521" stroke-width="1"/>
     <text class="mono" x="24" y="226" font-size="8.8" fill="#a5a5aa" letter-spacing="0.4">
-      <tspan fill="#f4f4f2" font-weight="500">7</tspan> releases in 3 days · <tspan fill="#f4f4f2" font-weight="500">4.5 MB</tspan> installer · <tspan fill="#f4ff52" font-weight="500">&lt;2% CPU</tspan>
+      <tspan fill="#f4f4f2" font-weight="500">9</tspan> releases in 18 days · <tspan fill="#f4f4f2" font-weight="500">4.5 MB</tspan> installer · <tspan fill="#f4ff52" font-weight="500">&lt;2% CPU</tspan>
     </text>
     <text class="mono" x="436" y="226" text-anchor="end" font-size="9" font-weight="500" fill="#f4ff52">↗</text>
   </g>
