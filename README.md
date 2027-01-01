@@ -1,79 +1,137 @@
-<!-- Profile README for Tanishq Saria (@illUMiNAl004) -->
+<!-- Direction A: Velocity Twin + 3D Wireframe Camera -->
+<div align="center">
+  <a href="https://iamtanishqsaria.vercel.app">
+    <img src="./assets/hero-velocity.svg" width="100%" alt="Tanishq Saria · Velocity Portfolio Hero" />
+  </a>
+</div>
 
+<br/>
+
+<div align="center">
+  <img src="./assets/camera-3d.svg" width="100%" alt="3D wireframe camera showcase and discipline strip" />
+</div>
+
+<br/>
+
+<!-- FLAGSHIP BENTO: 2-UP ROW 1 -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=F7F7F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Tanishq+Saria!;Tech+Enthusiast"; alt="Typing SVG" />
+  <a href="https://duehalo.netlify.app"><img src="./assets/tile-duehalo.svg" width="49.2%" alt="DueHalo · Spotlight, but for your deadlines." /></a>
+  <a href="https://foundthelost.com"><img src="./assets/tile-foundthelost.svg" width="49.2%" alt="FoundTheLost · Make lost temporary." /></a>
 </p>
 
+<!-- FLAGSHIP BENTO: 2-UP ROW 2 -->
 <p align="center">
-  <a href="https://iamtanishqsaria.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-%23007ACC.svg?&style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://github.com/illUMiNAl004"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/tanishqsaria"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://iamtanishqsaria.vercel.app"><img src="./assets/tile-doal.svg" width="49.2%" alt="Doal · Close the lid. Your Mac keeps going." /></a>
+  <a href="https://iamtanishqsaria.vercel.app"><img src="./assets/tile-speedkey.svg" width="49.2%" alt="SpeedKey · Your agent signs in. Your password stays yours." /></a>
 </p>
 
----
-
-### 🚀 About Me
-
-🌟 **Software Engineering Intern** @ SolarWinds  
-🎓 CS @ UMass Amherst (Chancellor’s Award Scholar)  
-🧑‍🏫 Teaching Assistant | 🌐 Arc Student Ambassador  
-💡 Passionate about AI, developer tools, and building things that matter
-
----
-
-### 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node-dot-js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-<!-- Add more if you like! -->
-
----
-
-### 💼 Experience
-
-- **Software Engineering Intern, SolarWinds**  
-  Understand, develop and work on User Experience in the Flagship Observability Platform.
-
-- **Teaching Assistant, UMass Amherst**  
-  Lead Data Structures labs, clarify tough CS concepts, and enhance grading automation for 30+ students.
-
-- **Arc Student Ambassador, The Browser Company**  
-  Demo, teach, and foster campus tech adoption as one of 50 global Arc ambassadors.
-
-- **Fellow Intern, Headstarter AI**  
-  Built full-stack AI prototypes with Next.js, Firebase, AWS, and OpenAI API.
-
----
-
-### 🌟 Featured Projects
-
-<!-- Replace the placeholder links with your real repo URLs -->
-- [**GitProfAlyzer**](https://github.com/illUMiNAl004/GitProfAlyzer) – Visualize and analyze GitHub profiles with Next.js, Node.js, and Chart.js  
-- [**StudyFlashAI**](https://github.com/illUMiNAl004/StudyFlashAI) – Personalized AI flashcards from PDFs/URLs using Grog API & OpenAI  
-- [**Tagengo Landing Page**](https://github.com/illUMiNAl004/Tagengo-Landing-Page) – AI/AR-powered language learning, built with HTML & Tailwind CSS
-
----
-
-### 📊 GitHub Stats
-
+<!-- LIVE BUILDS BENTO: 3-UP ROW 3 -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=illUMiNAl004&show_icons=true&theme=radical" alt="Tanishq's GitHub stats" height="185"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=illUMiNAl004&theme=radical&date_format=M%20j%5B%2C%20Y%5D" height="185"/>
+  <a href="https://finditsdoppel.vercel.app"><img src="./assets/tile-doppel.svg" width="32.5%" alt="Doppel · Find any product's doppelgänger." /></a>
+  <a href="https://yap-offload.vercel.app"><img src="./assets/tile-yapload.svg" width="32.5%" alt="Yapload · Talk your day out." /></a>
+  <a href="https://github.com/illUMiNAl004/automons"><img src="./assets/tile-automons.svg" width="32.5%" alt="Automons · Element auto-battler engine." /></a>
 </p>
 
----
+<br/>
 
-### ✨ Fun Facts
+<div align="center">
+  <img src="./assets/telemetry-strip.svg" width="100%" alt="Work and Build Telemetry Preview" />
+</div>
 
-- 🕹️ Love building side projects & automations  
-- 🌏 Coffee enthusiast & traveler  
-- 🎨 Always up for UI/UX experiments
+<br/>
 
-<!-- Feel free to add more sections: blog posts, certifications, more stats, etc. -->
+<!-- Interactive terminal drawers (native GitHub <details>) -->
+<details>
+<summary><code>❯ cat ~/now.json</code></summary>
+
+```json
+{
+  "building": [
+    "DueHalo v0.4.4 · private beta macOS deadline bar",
+    "FoundTheLost · cofounded, open beta, Spring 2027 UMass pilot",
+    "Doal · lid-closed awake mode for Mac",
+    "SpeedKey · password manager for AI agents"
+  ],
+  "researching": "Quantum repeater chains in Julia at ACQuIRe Quantum Lab",
+  "teaching": "Undergraduate TA, Manning CICS (AI, previously Intro to C)",
+  "watching": "Every WWDC and Google I/O keynote on day one",
+  "looking_for": "New grad SWE / Product / AI roles starting May 2027 (US & Dubai)"
+}
+```
+
+</details>
+
+<details>
+<summary><code>❯ ls ~/work/ &amp;&amp; cat ~/honors.txt</code></summary>
+
+- **1st Prize · Adobe Create Now** (San Jose, Jul 2026) · team took first out of around 10 teams at Adobe HQ
+- **1st Place &amp; $3,000 · Berthiaume Tech Challenge** (UMass, Nov 2026) · pitched **FoundTheLost** out of 50+ teams
+- **Chancellor's Award Scholar** · UMass Amherst
+- **Arc Student Ambassador** · The Browser Company (1 of 50 worldwide, 2,500+ UMass users)
+- **IBM Z Student Ambassador** · leadership &amp; mainframe computing program
+- **Consumer Insights Extern** · Beats by Dre (Summer 2024, Python sentiment analysis on customer reviews)
+- **Software Engineering Fellow** · Headstarter (Summer 2024)
+
+</details>
+
+<details>
+<summary><code>❯ cat ~/stack.yml</code></summary>
+
+```yaml
+product_and_ui:
+  - TypeScript, React, Next.js, Tailwind CSS, HTML/CSS
+backend_and_data:
+  - Python, SQL, Node.js, REST APIs, PostgreSQL
+ai_and_evals:
+  - Evaluation harnesses, multi-provider fallbacks, prompt & dataset labeling
+native_and_systems:
+  - Swift (macOS), Julia, C, Git, Linux
+```
+
+</details>
+
+<details>
+<summary><code>❯ open ~/links</code></summary>
+
+| Destination | Link |
+| :--- | :--- |
+| **Portfolio** | [iamtanishqsaria.vercel.app](https://iamtanishqsaria.vercel.app) |
+| **LinkedIn** | [linkedin.com/in/tanishq-s](https://www.linkedin.com/in/tanishq-s) |
+| **GitHub** | [github.com/illUMiNAl004](https://github.com/illUMiNAl004) |
+| **DueHalo** | [duehalo.netlify.app](https://duehalo.netlify.app) · [releases](https://github.com/illUMiNAl004/duehalo-releases) |
+| **FoundTheLost** | [foundthelost.com](https://foundthelost.com) |
+| **Doppel** | [finditsdoppel.vercel.app](https://finditsdoppel.vercel.app) |
+| **Yapload** | [yap-offload.vercel.app](https://yap-offload.vercel.app) · [source](https://github.com/illUMiNAl004/Yap-Offload) |
+| **Automons** | [github.com/illUMiNAl004/automons](https://github.com/illUMiNAl004/automons) |
+
+</details>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/work-spine.svg" width="100%" alt="Work and Campus Experience Spine" />
+</div>
+
+<br/>
+
+<!-- LIVE GITHUB ACTIONS SLOTS (uncomment after first .github/workflows/velocity-readme.yml run creates output branch)
+<div align="center">
+  <img src="https://raw.githubusercontent.com/illUMiNAl004/illUMiNAl004/output/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Isometric Contribution Skyline" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/illUMiNAl004/illUMiNAl004/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+</div>
+-->
+
+### Also Built
+
+| Year | Project | Notes |
+| :--- | :--- | :--- |
+| 2026 | **Future of Computing** | Website for the UMass CICS Tech Conference (~80 attendees) |
+| 2026 | **MenuLens** | Hackathon team of 3 · photo of a menu to dish previews |
+| 2026 | **UserZero** | Hackathon build · automated UX walkthrough reports |
+| 2025 | **[StudyBuddy](https://github.com/illUMiNAl004/StudyBuddy)** | *Team project* · find study groups at UMass |
+| 2025 | **[RideLink](https://github.com/illUMiNAl004/CS520ProjectTeam4)** | *Team project* · campus rideshare map, booking &amp; matching |
+| 2025 | **SwipeUMass** | Card-swipe discovery for campus events |
+| 2024 | **uSwap** | Weekend build (team of 2) · campus buy, sell &amp; swap |
+| 2024 | **StudyFlash** / **Inventoracker** | Notes to flashcards &amp; home inventory tracker |
